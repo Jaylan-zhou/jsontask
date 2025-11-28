@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# 环境变量和敏感信息
+.env
+.env.local
+*.env
+
+# 日志文件
+logs/
+*.log
+
+# 数据文件（可能很大）
+目录1_问答对.json
+目录1_问答对_backup.json
+目录2_问答对.json
+*.json
+!输出样例.json
+
+# PDF文件（可能很大）
+1/
+2/
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*_backup.*
+
